@@ -1,0 +1,52 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: rgb(224, 195, 224);
+}
+
+.track {
+    width: 300px;
+    overflow: hidden;
+    height: 80px;
+    border-radius: 8px;
+    background-color: purple;
+}
+
+.train {
+    display: flex;
+    width: max-content;
+    align-items: center;
+    height: 100%;
+    animation-name: scroll-left;
+    animation-duration: 30s; /* Or whatever duration you choose */
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-play-state: running;
+    gap: 20px;
+}
+
+
+@keyframes scroll-left {
+    0% {transform: translateX(0%);}
+    100% {transform: translateX(-50%);}
+}
+
+p {
+    padding: 20px;
+    border-radius: 50%;
+    background-color: rgb(193, 165, 220);
+    transition: transform 0.3s ease-in;
+    
+}
+
+p:hover {
+    transform: rotateX(12deg) scale(1.5);
+}
